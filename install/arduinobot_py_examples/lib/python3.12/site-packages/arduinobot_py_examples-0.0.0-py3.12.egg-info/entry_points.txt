@@ -1,0 +1,7 @@
+[console_scripts]
+my_action_client = arduinobot_py_examples.simple_action_client:main
+my_action_server = arduinobot_py_examples.simple_action_server:main
+my_param = arduinobot_py_examples.simple_parameter:main
+my_publisher = arduinobot_py_examples.simple_publisher:main
+my_subscriber = arduinobot_py_examples.simple_subscriber:main
+simple_moveit_interface = arduinobot_py_examples.simple_moveit_interface:main

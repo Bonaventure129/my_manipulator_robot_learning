@@ -1,0 +1,9 @@
+/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_moveit/CMakeFiles/uninstall.dir
+/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_moveit/CMakeFiles/arduinobot_moveit_uninstall.dir
+/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_moveit/CMakeFiles/test.dir
+/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_moveit/CMakeFiles/edit_cache.dir
+/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_moveit/CMakeFiles/rebuild_cache.dir
+/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_moveit/CMakeFiles/list_install_components.dir
+/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_moveit/CMakeFiles/install.dir
+/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_moveit/CMakeFiles/install/local.dir
+/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_moveit/CMakeFiles/install/strip.dir

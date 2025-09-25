@@ -1,0 +1,42 @@
+[0.024s] Invoking command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_cpp_examples -DCMAKE_INSTALL_PREFIX=/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples
+[0.153s] -- The C compiler identification is GNU 13.3.0
+[0.265s] -- The CXX compiler identification is GNU 13.3.0
+[0.307s] -- Detecting C compiler ABI info
+[0.619s] -- Detecting C compiler ABI info - done
+[0.671s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.671s] -- Detecting C compile features
+[0.672s] -- Detecting C compile features - done
+[0.699s] -- Detecting CXX compiler ABI info
+[1.083s] -- Detecting CXX compiler ABI info - done
+[1.132s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.134s] -- Detecting CXX compile features
+[1.134s] -- Detecting CXX compile features - done
+[1.147s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.462s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.793s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.349s] -- Added test 'lint_cmake' to check CMake code style
+[2.359s] -- Added test 'xmllint' to check XML markup files
+[2.369s] -- Configuring done (2.3s)
+[2.387s] -- Generating done (0.0s)
+[2.397s] -- Build files have been written to: /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples
+[2.418s] Invoked command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_cpp_examples -DCMAKE_INSTALL_PREFIX=/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples
+[2.418s] Invoking command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples -- -j4 -l4
+[2.587s] Invoked command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples -- -j4 -l4
+[2.626s] Invoking command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples
+[2.657s] -- Install configuration: ""
+[2.657s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/package_run_dependencies/arduinobot_cpp_examples
+[2.658s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/parent_prefix_path/arduinobot_cpp_examples
+[2.658s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/ament_prefix_path.sh
+[2.659s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/ament_prefix_path.dsv
+[2.659s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/path.sh
+[2.660s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/path.dsv
+[2.660s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.bash
+[2.660s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.sh
+[2.660s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.zsh
+[2.660s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.dsv
+[2.663s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/package.dsv
+[2.663s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/packages/arduinobot_cpp_examples
+[2.663s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/cmake/arduinobot_cpp_examplesConfig.cmake
+[2.663s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/cmake/arduinobot_cpp_examplesConfig-version.cmake
+[2.666s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/package.xml
+[2.681s] Invoked command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples
