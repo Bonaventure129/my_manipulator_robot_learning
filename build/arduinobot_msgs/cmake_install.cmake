@@ -67,6 +67,10 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/arduinobot_msgs/action" TYPE FILE FILES "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_type_description/arduinobot_msgs/action/Bona.json")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include/arduinobot_msgs/arduinobot_msgs" TYPE DIRECTORY FILES "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_c/arduinobot_msgs/" REGEX "/[^/]*\\.h$")
 endif()
 
@@ -399,6 +403,10 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/arduinobot_msgs/action" TYPE FILE FILES "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_adapter/arduinobot_msgs/action/Bona.idl")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/arduinobot_msgs/srv" TYPE FILE FILES "/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs/srv/AddTwoInts.srv")
 endif()
 
@@ -416,6 +424,10 @@ endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/arduinobot_msgs/action" TYPE FILE FILES "/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs/action/ArduinobotTask.action")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/arduinobot_msgs/action" TYPE FILE FILES "/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs/action/Bona.action")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)

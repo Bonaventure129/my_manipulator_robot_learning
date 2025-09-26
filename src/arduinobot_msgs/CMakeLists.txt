@@ -16,7 +16,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/QuaternionToEuler.srv"
   "action/Fibonacci.action"
   "action/ArduinobotTask.action"
-
+  "action/Bona.action"
 )
 
 

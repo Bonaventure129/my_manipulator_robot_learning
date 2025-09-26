@@ -5,6 +5,7 @@
     "/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs:srv/EulerToQuaternion.srv",
     "/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs:srv/QuaternionToEuler.srv",
     "/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs:action/Fibonacci.action",
-    "/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs:action/ArduinobotTask.action"
+    "/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs:action/ArduinobotTask.action",
+    "/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs:action/Bona.action"
   ]
 }

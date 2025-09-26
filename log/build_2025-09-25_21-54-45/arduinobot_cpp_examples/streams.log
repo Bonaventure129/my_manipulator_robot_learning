@@ -1,0 +1,20 @@
+[0.037s] Invoking command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples -- -j4 -l4
+[0.850s] Invoked command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples -- -j4 -l4
+[0.851s] Invoking command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples
+[0.873s] -- Install configuration: ""
+[0.875s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/package_run_dependencies/arduinobot_cpp_examples
+[0.877s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/parent_prefix_path/arduinobot_cpp_examples
+[0.878s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/ament_prefix_path.sh
+[0.878s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/ament_prefix_path.dsv
+[0.878s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/path.sh
+[0.878s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/path.dsv
+[0.881s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.bash
+[0.881s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.sh
+[0.882s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.zsh
+[0.882s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.dsv
+[0.889s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/package.dsv
+[0.891s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/packages/arduinobot_cpp_examples
+[0.893s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/cmake/arduinobot_cpp_examplesConfig.cmake
+[0.895s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/cmake/arduinobot_cpp_examplesConfig-version.cmake
+[0.895s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/package.xml
+[0.937s] Invoked command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_cpp_examples

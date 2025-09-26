@@ -1,0 +1,26 @@
+[12.380s] Invoking command in '/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_py_examples': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arduinobot_py_examples build --build-base /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_py_examples/build install --record /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_py_examples/install.log --single-version-externally-managed install_data
+[12.716s] running egg_info
+[12.742s] writing ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/PKG-INFO
+[12.742s] writing dependency_links to ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/dependency_links.txt
+[12.743s] writing entry points to ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/entry_points.txt
+[12.743s] writing requirements to ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/requires.txt
+[12.743s] writing top-level names to ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/top_level.txt
+[12.797s] reading manifest file '../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/SOURCES.txt'
+[12.798s] writing manifest file '../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info/SOURCES.txt'
+[12.798s] running build
+[12.798s] running build_py
+[12.799s] running install
+[12.807s] running install_lib
+[12.834s] running install_data
+[12.834s] running install_egg_info
+[12.862s] removing '/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages/arduinobot_py_examples-0.0.0-py3.12.egg-info' (and everything under it)
+[12.863s] Copying ../../build/arduinobot_py_examples/arduinobot_py_examples.egg-info to /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages/arduinobot_py_examples-0.0.0-py3.12.egg-info
+[12.864s] running install_scripts
+[13.035s] Installing my_action_client script to /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/arduinobot_py_examples
+[13.035s] Installing my_action_server script to /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/arduinobot_py_examples
+[13.035s] Installing my_param script to /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/arduinobot_py_examples
+[13.036s] Installing my_publisher script to /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/arduinobot_py_examples
+[13.036s] Installing my_subscriber script to /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/arduinobot_py_examples
+[13.036s] Installing simple_moveit_interface script to /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/arduinobot_py_examples
+[13.036s] writing list of installed files to '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_py_examples/install.log'
+[13.075s] Invoked command in '/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_py_examples' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arduinobot_py_examples build --build-base /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_py_examples/build install --record /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_py_examples/install.log --single-version-externally-managed install_data

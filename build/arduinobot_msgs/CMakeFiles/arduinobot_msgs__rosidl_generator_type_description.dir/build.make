@@ -71,6 +71,7 @@ CMakeFiles/arduinobot_msgs__rosidl_generator_type_description: rosidl_generator_
 CMakeFiles/arduinobot_msgs__rosidl_generator_type_description: rosidl_generator_type_description/arduinobot_msgs/srv/QuaternionToEuler.json
 CMakeFiles/arduinobot_msgs__rosidl_generator_type_description: rosidl_generator_type_description/arduinobot_msgs/action/Fibonacci.json
 CMakeFiles/arduinobot_msgs__rosidl_generator_type_description: rosidl_generator_type_description/arduinobot_msgs/action/ArduinobotTask.json
+CMakeFiles/arduinobot_msgs__rosidl_generator_type_description: rosidl_generator_type_description/arduinobot_msgs/action/Bona.json
 
 rosidl_generator_type_description/arduinobot_msgs/srv/AddTwoInts.json: /opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description
 rosidl_generator_type_description/arduinobot_msgs/srv/AddTwoInts.json: /opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_type_description/__init__.py
@@ -79,6 +80,7 @@ rosidl_generator_type_description/arduinobot_msgs/srv/AddTwoInts.json: rosidl_ad
 rosidl_generator_type_description/arduinobot_msgs/srv/AddTwoInts.json: rosidl_adapter/arduinobot_msgs/srv/QuaternionToEuler.idl
 rosidl_generator_type_description/arduinobot_msgs/srv/AddTwoInts.json: rosidl_adapter/arduinobot_msgs/action/Fibonacci.idl
 rosidl_generator_type_description/arduinobot_msgs/srv/AddTwoInts.json: rosidl_adapter/arduinobot_msgs/action/ArduinobotTask.idl
+rosidl_generator_type_description/arduinobot_msgs/srv/AddTwoInts.json: rosidl_adapter/arduinobot_msgs/action/Bona.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating type hashes for ROS interfaces"
 	/usr/bin/python3 /opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description --generator-arguments-file /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_type_description__arguments.json
 
@@ -94,8 +96,12 @@ rosidl_generator_type_description/arduinobot_msgs/action/Fibonacci.json: rosidl_
 rosidl_generator_type_description/arduinobot_msgs/action/ArduinobotTask.json: rosidl_generator_type_description/arduinobot_msgs/srv/AddTwoInts.json
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_type_description/arduinobot_msgs/action/ArduinobotTask.json
 
+rosidl_generator_type_description/arduinobot_msgs/action/Bona.json: rosidl_generator_type_description/arduinobot_msgs/srv/AddTwoInts.json
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_type_description/arduinobot_msgs/action/Bona.json
+
 arduinobot_msgs__rosidl_generator_type_description: CMakeFiles/arduinobot_msgs__rosidl_generator_type_description
 arduinobot_msgs__rosidl_generator_type_description: rosidl_generator_type_description/arduinobot_msgs/action/ArduinobotTask.json
+arduinobot_msgs__rosidl_generator_type_description: rosidl_generator_type_description/arduinobot_msgs/action/Bona.json
 arduinobot_msgs__rosidl_generator_type_description: rosidl_generator_type_description/arduinobot_msgs/action/Fibonacci.json
 arduinobot_msgs__rosidl_generator_type_description: rosidl_generator_type_description/arduinobot_msgs/srv/AddTwoInts.json
 arduinobot_msgs__rosidl_generator_type_description: rosidl_generator_type_description/arduinobot_msgs/srv/EulerToQuaternion.json

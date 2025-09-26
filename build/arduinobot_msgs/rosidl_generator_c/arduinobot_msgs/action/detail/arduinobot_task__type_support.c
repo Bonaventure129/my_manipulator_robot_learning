@@ -4,9 +4,9 @@
 
 #include <string.h>
 
-#include "arduinobot_msgs/action/detail/arduinobot_task__type_support.h"
-#include "arduinobot_msgs/action/detail/arduinobot_task__struct.h"
 #include "rosidl_typesupport_interface/macros.h"
+#include "arduinobot_msgs/action/detail/arduinobot_task__struct.h"
+#include "arduinobot_msgs/action/detail/arduinobot_task__type_support.h"
 #include "arduinobot_msgs/action/detail/arduinobot_task__functions.h"
 
 #ifdef __cplusplus

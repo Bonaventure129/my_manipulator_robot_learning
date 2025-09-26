@@ -1,0 +1,283 @@
+[0.126s] Invoking command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs -- -j4 -l4
+[1.511s] [  1%] Built target arduinobot_msgs__rosidl_generator_type_description
+[1.792s] [  2%] Built target arduinobot_msgs__cpp
+[2.040s] [ 26%] Built target arduinobot_msgs__rosidl_generator_c
+[2.205s] [ 35%] Built target arduinobot_msgs__rosidl_typesupport_fastrtps_c
+[2.228s] [ 45%] Built target arduinobot_msgs__rosidl_typesupport_fastrtps_cpp
+[2.282s] [ 54%] Built target arduinobot_msgs__rosidl_typesupport_introspection_c
+[2.392s] [ 54%] Built target ament_cmake_python_copy_arduinobot_msgs
+[2.424s] [ 64%] Built target arduinobot_msgs__rosidl_typesupport_cpp
+[2.434s] [ 73%] Built target arduinobot_msgs__rosidl_typesupport_introspection_cpp
+[2.436s] [ 83%] Built target arduinobot_msgs__rosidl_typesupport_c
+[2.463s] [ 83%] Built target arduinobot_msgs
+[2.492s] [ 84%] Built target arduinobot_msgs__py
+[2.627s] [ 92%] Built target arduinobot_msgs__rosidl_generator_py
+[2.726s] [ 95%] Built target arduinobot_msgs_s__rosidl_typesupport_introspection_c
+[2.727s] [ 97%] Built target arduinobot_msgs_s__rosidl_typesupport_c
+[2.727s] [100%] Built target arduinobot_msgs_s__rosidl_typesupport_fastrtps_c
+[2.903s] running egg_info
+[2.936s] writing arduinobot_msgs.egg-info/PKG-INFO
+[2.936s] writing dependency_links to arduinobot_msgs.egg-info/dependency_links.txt
+[2.937s] writing top-level names to arduinobot_msgs.egg-info/top_level.txt
+[3.034s] reading manifest file 'arduinobot_msgs.egg-info/SOURCES.txt'
+[3.089s] writing manifest file 'arduinobot_msgs.egg-info/SOURCES.txt'
+[3.125s] [100%] Built target ament_cmake_python_build_arduinobot_msgs_egg
+[3.139s] Invoked command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs -- -j4 -l4
+[3.245s] Invoking command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs
+[3.372s] -- Install configuration: ""
+[3.372s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/ament_index/resource_index/rosidl_interfaces/arduinobot_msgs
+[3.373s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/srv/AddTwoInts.json
+[3.373s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/srv/EulerToQuaternion.json
+[3.373s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/srv/QuaternionToEuler.json
+[3.373s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/action/Fibonacci.json
+[3.373s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/action/ArduinobotTask.json
+[3.374s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/action/Bona.json
+[3.374s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs
+[3.374s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action
+[3.374s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/fibonacci.h
+[3.374s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail
+[3.374s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__functions.c
+[3.374s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__functions.c
+[3.374s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__type_support.c
+[3.425s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__struct.h
+[3.425s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__type_support.c
+[3.426s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__functions.h
+[3.426s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__type_support.h
+[3.426s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__functions.h
+[3.426s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__description.c
+[3.426s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__functions.c
+[3.427s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__functions.h
+[3.427s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__description.c
+[3.427s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__type_support.h
+[3.427s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__type_support.h
+[3.427s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__struct.h
+[3.427s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__description.c
+[3.427s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__type_support.c
+[3.477s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__struct.h
+[3.478s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/arduinobot_task.h
+[3.479s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/bona.h
+[3.479s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/msg
+[3.479s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/msg/rosidl_generator_c__visibility_control.h
+[3.479s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv
+[3.480s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail
+[3.480s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__struct.h
+[3.480s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__description.c
+[3.480s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__functions.c
+[3.480s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__type_support.h
+[3.481s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__functions.c
+[3.481s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__struct.h
+[3.481s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__type_support.c
+[3.481s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__type_support.h
+[3.481s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__description.c
+[3.481s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__functions.h
+[3.481s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__functions.h
+[3.481s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__functions.h
+[3.481s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__type_support.h
+[3.482s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__description.c
+[3.482s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__struct.h
+[3.482s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__type_support.c
+[3.482s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__functions.c
+[3.482s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__type_support.c
+[3.482s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/add_two_ints.h
+[3.482s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/quaternion_to_euler.h
+[3.482s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/euler_to_quaternion.h
+[3.482s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/environment/library_path.sh
+[3.482s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/environment/library_path.dsv
+[3.711s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/libarduinobot_msgs__rosidl_generator_c.so
+[3.712s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs
+[3.713s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action
+[3.713s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail
+[3.714s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__rosidl_typesupport_fastrtps_c.h
+[3.714s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__rosidl_typesupport_fastrtps_c.h
+[3.715s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__rosidl_typesupport_fastrtps_c.h
+[3.715s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/msg
+[3.715s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.716s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv
+[3.716s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail
+[3.716s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_c.h
+[3.717s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__rosidl_typesupport_fastrtps_c.h
+[3.717s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__rosidl_typesupport_fastrtps_c.h
+[3.768s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/libarduinobot_msgs__rosidl_typesupport_fastrtps_c.so
+[3.769s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs
+[3.769s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action
+[3.770s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/fibonacci.hpp
+[3.771s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail
+[3.771s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__struct.hpp
+[3.772s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__struct.hpp
+[3.772s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__traits.hpp
+[3.773s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__type_support.hpp
+[3.775s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__traits.hpp
+[3.776s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__builder.hpp
+[3.777s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__type_support.hpp
+[3.777s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__traits.hpp
+[3.778s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__builder.hpp
+[3.779s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__struct.hpp
+[3.779s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__builder.hpp
+[3.780s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__type_support.hpp
+[3.780s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/arduinobot_task.hpp
+[3.781s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/bona.hpp
+[3.782s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/msg
+[3.782s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.782s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv
+[3.782s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/euler_to_quaternion.hpp
+[3.782s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail
+[3.782s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__type_support.hpp
+[3.782s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__builder.hpp
+[3.783s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__builder.hpp
+[3.783s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__struct.hpp
+[3.783s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__type_support.hpp
+[3.783s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__traits.hpp
+[3.783s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__builder.hpp
+[3.783s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__struct.hpp
+[3.783s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__traits.hpp
+[3.783s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__struct.hpp
+[3.783s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__traits.hpp
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__type_support.hpp
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/quaternion_to_euler.hpp
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/add_two_ints.hpp
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__rosidl_typesupport_fastrtps_cpp.hpp
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/dds_fastrtps
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__rosidl_typesupport_fastrtps_cpp.hpp
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__rosidl_typesupport_fastrtps_cpp.hpp
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/msg
+[3.784s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.785s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv
+[3.785s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail
+[3.785s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__rosidl_typesupport_fastrtps_cpp.hpp
+[3.785s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[3.785s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/dds_fastrtps
+[3.785s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__rosidl_typesupport_fastrtps_cpp.hpp
+[3.858s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/libarduinobot_msgs__rosidl_typesupport_fastrtps_cpp.so
+[3.859s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs
+[3.860s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action
+[3.860s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail
+[3.861s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__type_support.c
+[3.861s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__type_support.c
+[3.862s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__rosidl_typesupport_introspection_c.h
+[3.862s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__rosidl_typesupport_introspection_c.h
+[3.863s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__rosidl_typesupport_introspection_c.h
+[3.863s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__type_support.c
+[3.976s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/msg
+[3.977s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.978s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv
+[3.979s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail
+[3.980s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__rosidl_typesupport_introspection_c.h
+[3.980s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__rosidl_typesupport_introspection_c.h
+[3.981s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__rosidl_typesupport_introspection_c.h
+[3.981s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__type_support.c
+[3.982s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__type_support.c
+[3.983s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__type_support.c
+[4.092s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/libarduinobot_msgs__rosidl_typesupport_introspection_c.so
+[4.223s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/libarduinobot_msgs__rosidl_typesupport_c.so
+[4.224s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs
+[4.225s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action
+[4.225s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail
+[4.226s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__rosidl_typesupport_introspection_cpp.hpp
+[4.226s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/bona__type_support.cpp
+[4.226s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__rosidl_typesupport_introspection_cpp.hpp
+[4.227s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__type_support.cpp
+[4.227s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/fibonacci__rosidl_typesupport_introspection_cpp.hpp
+[4.227s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/action/detail/arduinobot_task__type_support.cpp
+[4.227s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv
+[4.228s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail
+[4.228s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__rosidl_typesupport_introspection_cpp.hpp
+[4.228s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__type_support.cpp
+[4.229s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__rosidl_typesupport_introspection_cpp.hpp
+[4.229s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/quaternion_to_euler__type_support.cpp
+[4.229s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/add_two_ints__rosidl_typesupport_introspection_cpp.hpp
+[4.229s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/include/arduinobot_msgs/arduinobot_msgs/srv/detail/euler_to_quaternion__type_support.cpp
+[4.333s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/libarduinobot_msgs__rosidl_typesupport_introspection_cpp.so
+[4.446s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/libarduinobot_msgs__rosidl_typesupport_cpp.so
+[4.446s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/environment/pythonpath.sh
+[4.446s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/environment/pythonpath.dsv
+[4.446s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs-0.0.0-py3.12.egg-info
+[4.447s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[4.447s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[4.447s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[4.447s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[4.447s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs
+[4.448s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/action
+[4.448s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/action/_fibonacci.py
+[4.448s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/action/_bona_s.c
+[4.448s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/action/_arduinobot_task.py
+[4.448s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/action/__init__.py
+[4.449s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/action/_arduinobot_task_s.c
+[4.449s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/action/_fibonacci_s.c
+[4.449s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/action/_bona.py
+[4.449s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/arduinobot_msgs_s__rosidl_typesupport_introspection_c.so
+[4.449s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/_arduinobot_msgs_s.ep.rosidl_typesupport_c.c
+[4.449s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/_arduinobot_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[4.449s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/__init__.py
+[4.450s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/arduinobot_msgs_s__rosidl_typesupport_fastrtps_c.so
+[4.450s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/arduinobot_msgs_s__rosidl_typesupport_c.so
+[4.450s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/srv
+[4.450s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/srv/_euler_to_quaternion.py
+[4.450s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/srv/_add_two_ints.py
+[4.450s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/srv/_quaternion_to_euler_s.c
+[4.450s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/srv/__init__.py
+[4.451s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/srv/_euler_to_quaternion_s.c
+[4.451s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/srv/_quaternion_to_euler.py
+[4.451s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/srv/_add_two_ints_s.c
+[4.451s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/_arduinobot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.559s] Listing '/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs'...
+[4.559s] Listing '/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/action'...
+[4.559s] Listing '/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/srv'...
+[4.665s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/arduinobot_msgs_s__rosidl_typesupport_fastrtps_c.so
+[4.933s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/arduinobot_msgs_s__rosidl_typesupport_introspection_c.so
+[5.024s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages/arduinobot_msgs/arduinobot_msgs_s__rosidl_typesupport_c.so
+[5.114s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/libarduinobot_msgs__rosidl_generator_py.so
+[5.115s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/srv/AddTwoInts.idl
+[5.117s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/srv/EulerToQuaternion.idl
+[5.118s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/srv/QuaternionToEuler.idl
+[5.118s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/action/Fibonacci.idl
+[5.119s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/action/ArduinobotTask.idl
+[5.120s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/action/Bona.idl
+[5.121s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/srv/AddTwoInts.srv
+[5.122s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/srv/EulerToQuaternion.srv
+[5.123s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/srv/QuaternionToEuler.srv
+[5.124s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/action/Fibonacci.action
+[5.124s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/action/ArduinobotTask.action
+[5.125s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/action/Bona.action
+[5.126s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/ament_index/resource_index/package_run_dependencies/arduinobot_msgs
+[5.126s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/ament_index/resource_index/parent_prefix_path/arduinobot_msgs
+[5.126s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/environment/ament_prefix_path.sh
+[5.126s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/environment/ament_prefix_path.dsv
+[5.127s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/environment/path.sh
+[5.127s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/environment/path.dsv
+[5.127s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/local_setup.bash
+[5.127s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/local_setup.sh
+[5.128s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/local_setup.zsh
+[5.128s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/local_setup.dsv
+[5.128s] -- Installing: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/package.dsv
+[5.128s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/ament_index/resource_index/packages/arduinobot_msgs
+[5.128s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/export_arduinobot_msgs__rosidl_generator_cExport.cmake
+[5.129s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/export_arduinobot_msgs__rosidl_generator_cExport-noconfig.cmake
+[5.129s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/export_arduinobot_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[5.129s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/export_arduinobot_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.129s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/export_arduinobot_msgs__rosidl_generator_cppExport.cmake
+[5.130s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/export_arduinobot_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.130s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/export_arduinobot_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.130s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/arduinobot_msgs__rosidl_typesupport_introspection_cExport.cmake
+[5.130s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/arduinobot_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.130s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/arduinobot_msgs__rosidl_typesupport_cExport.cmake
+[5.130s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/arduinobot_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[5.131s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/arduinobot_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[5.131s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/arduinobot_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.131s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/arduinobot_msgs__rosidl_typesupport_cppExport.cmake
+[5.131s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/arduinobot_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[5.131s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/export_arduinobot_msgs__rosidl_generator_pyExport.cmake
+[5.131s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/export_arduinobot_msgs__rosidl_generator_pyExport-noconfig.cmake
+[5.131s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/rosidl_cmake-extras.cmake
+[5.131s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.132s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.132s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[5.132s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[5.132s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.132s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.132s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/arduinobot_msgsConfig.cmake
+[5.132s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake/arduinobot_msgsConfig-version.cmake
+[5.133s] -- Up-to-date: /home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/package.xml
+[5.134s] Invoked command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs

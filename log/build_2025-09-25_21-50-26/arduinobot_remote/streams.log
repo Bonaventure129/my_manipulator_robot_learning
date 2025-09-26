@@ -1,0 +1,57 @@
+[0.035s] Invoking command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_remote': CMAKE_PREFIX_PATH=/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_utils:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_remote:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_moveit:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_controller:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_description:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_utils/lib/python3.12/site-packages:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_remote -- -j4 -l4
+[0.107s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.896s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.067s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.095s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.131s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.176s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.484s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.561s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[4.734s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[4.908s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[4.962s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.473s] -- Found rclcpp_action: 28.1.11 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[5.641s] -- Found rclcpp_components: 28.1.11 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[6.241s] -- Found arduinobot_msgs: 0.0.0 (/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/share/arduinobot_msgs/cmake)
+[6.307s] -- Found moveit_ros_planning_interface: 2.12.3 (/opt/ros/jazzy/share/moveit_ros_planning_interface/cmake)
+[16.160s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: date_time filesystem program_options system thread 
+[19.332s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[20.814s] -- Found parameter_traits: 0.5.0 (/opt/ros/jazzy/share/parameter_traits/cmake)
+[21.175s] -- Found rclcpp_lifecycle: 28.1.11 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[21.614s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: filesystem 
+[22.269s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[22.273s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[24.272s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread chrono 
+[24.517s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: thread system filesystem regex date_time program_options 
+[24.603s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread 
+[24.876s] -- Found rclpy: 7.1.5 (/opt/ros/jazzy/share/rclpy/cmake)
+[24.984s] Error parsing '/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_remote/package.xml':
+[60.558s] Traceback (most recent call last):
+[60.559s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>
+[60.559s]     main()
+[60.559s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main
+[60.560s]     raise e
+[60.560s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main
+[60.560s]     package = parse_package_string(
+[60.561s]               ^^^^^^^^^^^^^^^^^^^^^
+[60.561s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 786, in parse_package_string
+[60.562s]     raise InvalidPackage('Error(s):%s' % (''.join(['\n- %s' % e for e in errors])), filename)
+[60.562s] catkin_pkg.package.InvalidPackage: Error(s) in package '/home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_remote/package.xml':
+[60.562s] Error(s):
+[60.562s] - The generic dependency on 'rclpy' is redundant with: build_depend, build_export_depend, exec_depend
+[60.633s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[60.633s]   execute_process(/usr/bin/python3
+[60.633s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[60.634s]   /home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_remote/package.xml
+[60.634s]   /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_remote/ament_cmake_core/package.cmake)
+[60.634s]   returned error code 1
+[60.634s] Call Stack (most recent call first):
+[60.635s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[60.635s]   /opt/ros/jazzy/share/ament_cmake_python/cmake/ament_python_install_package.cmake:60 (ament_package_xml)
+[60.635s]   /opt/ros/jazzy/share/ament_cmake_python/cmake/ament_python_install_package.cmake:39 (_ament_cmake_python_install_package)
+[60.635s]   CMakeLists.txt:34 (ament_python_install_package)
+[60.636s] 
+[60.636s] [0m
+[60.636s] -- Configuring incomplete, errors occurred!
+[60.653s] gmake: *** [Makefile:254: cmake_check_build_system] Error 1
+[60.657s] Invoked command in '/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_remote' returned '2': CMAKE_PREFIX_PATH=/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_utils:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_remote:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_moveit:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_controller:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_description:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_cpp_examples:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_msgs/lib/python3.12/site-packages:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_utils/lib/python3.12/site-packages:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_py_examples/lib/python3.12/site-packages:/home/ugbah-awele-bonaventure/arduinobot_ws/install/arduinobot_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_remote -- -j4 -l4

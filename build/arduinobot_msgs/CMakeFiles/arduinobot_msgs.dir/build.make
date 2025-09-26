@@ -71,6 +71,7 @@ CMakeFiles/arduinobot_msgs: /home/ugbah-awele-bonaventure/arduinobot_ws/src/ardu
 CMakeFiles/arduinobot_msgs: /home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs/srv/QuaternionToEuler.srv
 CMakeFiles/arduinobot_msgs: /home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs/action/Fibonacci.action
 CMakeFiles/arduinobot_msgs: /home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs/action/ArduinobotTask.action
+CMakeFiles/arduinobot_msgs: /home/ugbah-awele-bonaventure/arduinobot_ws/src/arduinobot_msgs/action/Bona.action
 CMakeFiles/arduinobot_msgs: /opt/ros/jazzy/share/service_msgs/msg/ServiceEventInfo.idl
 CMakeFiles/arduinobot_msgs: /opt/ros/jazzy/share/action_msgs/msg/GoalInfo.idl
 CMakeFiles/arduinobot_msgs: /opt/ros/jazzy/share/action_msgs/msg/GoalStatus.idl

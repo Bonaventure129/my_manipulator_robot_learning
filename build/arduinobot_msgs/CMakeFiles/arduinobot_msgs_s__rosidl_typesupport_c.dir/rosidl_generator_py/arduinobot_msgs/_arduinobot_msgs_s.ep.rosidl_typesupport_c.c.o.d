@@ -247,4 +247,7 @@ CMakeFiles/arduinobot_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/ardui
  /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_c/arduinobot_msgs/action/detail/fibonacci__functions.h \
  /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_c/arduinobot_msgs/action/detail/arduinobot_task__type_support.h \
  /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_c/arduinobot_msgs/action/detail/arduinobot_task__struct.h \
- /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_c/arduinobot_msgs/action/detail/arduinobot_task__functions.h
+ /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_c/arduinobot_msgs/action/detail/arduinobot_task__functions.h \
+ /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_c/arduinobot_msgs/action/detail/bona__type_support.h \
+ /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_c/arduinobot_msgs/action/detail/bona__struct.h \
+ /home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_c/arduinobot_msgs/action/detail/bona__functions.h

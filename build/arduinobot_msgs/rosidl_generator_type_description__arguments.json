@@ -6,7 +6,8 @@
     "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_adapter/arduinobot_msgs:srv/EulerToQuaternion.idl",
     "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_adapter/arduinobot_msgs:srv/QuaternionToEuler.idl",
     "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_adapter/arduinobot_msgs:action/Fibonacci.idl",
-    "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_adapter/arduinobot_msgs:action/ArduinobotTask.idl"
+    "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_adapter/arduinobot_msgs:action/ArduinobotTask.idl",
+    "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_adapter/arduinobot_msgs:action/Bona.idl"
   ],
   "include_paths": [
     "service_msgs:/opt/ros/jazzy/share/service_msgs",

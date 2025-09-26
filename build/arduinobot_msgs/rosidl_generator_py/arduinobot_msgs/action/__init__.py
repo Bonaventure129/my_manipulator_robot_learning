@@ -5,6 +5,13 @@ from arduinobot_msgs.action._arduinobot_task import ArduinobotTask_GetResult_Res
 from arduinobot_msgs.action._arduinobot_task import ArduinobotTask_SendGoal_Event  # noqa: F401
 from arduinobot_msgs.action._arduinobot_task import ArduinobotTask_SendGoal_Request  # noqa: F401
 from arduinobot_msgs.action._arduinobot_task import ArduinobotTask_SendGoal_Response  # noqa: F401
+from arduinobot_msgs.action._bona import Bona  # noqa: F401
+from arduinobot_msgs.action._bona import Bona_GetResult_Event  # noqa: F401
+from arduinobot_msgs.action._bona import Bona_GetResult_Request  # noqa: F401
+from arduinobot_msgs.action._bona import Bona_GetResult_Response  # noqa: F401
+from arduinobot_msgs.action._bona import Bona_SendGoal_Event  # noqa: F401
+from arduinobot_msgs.action._bona import Bona_SendGoal_Request  # noqa: F401
+from arduinobot_msgs.action._bona import Bona_SendGoal_Response  # noqa: F401
 from arduinobot_msgs.action._fibonacci import Fibonacci  # noqa: F401
 from arduinobot_msgs.action._fibonacci import Fibonacci_GetResult_Event  # noqa: F401
 from arduinobot_msgs.action._fibonacci import Fibonacci_GetResult_Request  # noqa: F401

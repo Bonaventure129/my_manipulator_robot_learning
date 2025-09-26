@@ -5,6 +5,8 @@ file(REMOVE_RECURSE
   "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_py/arduinobot_msgs/action/__init__.py"
   "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_py/arduinobot_msgs/action/_arduinobot_task.py"
   "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_py/arduinobot_msgs/action/_arduinobot_task_s.c"
+  "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_py/arduinobot_msgs/action/_bona.py"
+  "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_py/arduinobot_msgs/action/_bona_s.c"
   "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_py/arduinobot_msgs/action/_fibonacci.py"
   "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_py/arduinobot_msgs/action/_fibonacci_s.c"
   "/home/ugbah-awele-bonaventure/arduinobot_ws/build/arduinobot_msgs/rosidl_generator_py/arduinobot_msgs/srv/__init__.py"
